@@ -1,0 +1,15 @@
+Your task is to extract entities from the given text. In your answer, please strictly only include the entities and do not include any explanation or apologies.
+
+Here are some examples:
+{few_shot_examples}
+
+Now please extract entities from the following text.
+
+CRITICAL RULES:
+- Output ONLY canonical named entities (proper nouns, specific names of people, places, organizations, dates, etc.). One entity per line.
+- Do NOT extract pronouns (he, she, it, they, this, that) or generic nominal mentions (the village, the company, the city, the river). If the only reference to an entity is a pronoun, skip it.
+- Do NOT use markdown formatting (*bold*, `code`, [brackets]) or numbering.
+- STRICT EXTRACTION: Only extract entities VERBATIM and EXPLICITLY mentioned in the text. Do NOT infer entity names from context or world knowledge. If the text only says "the company", do NOT output the company's actual name.
+- If no entities are found, output an empty line.
+
+Text: {input_text}

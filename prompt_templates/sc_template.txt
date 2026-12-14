@@ -1,0 +1,15 @@
+Given the following text and a relational triplet extracted from it:
+
+Text: {input_text}
+Triplet: {query_triplet}
+
+The relation '{query_relation}' in the triplet is defined as '{query_relation_definition}'. In this context, is there any relation appropriate to replace it? Please answer by providing only the letter of your choice.
+
+IMPORTANT disambiguation rules:
+- "date_of_birth" / "date of birth" / "date of death": These refer to CALENDAR DATES (day, month, year). If the object entity is a location (city, country), these are NOT appropriate.
+- "place_of_birth" / "place of birth" / "place of death": These refer to GEOGRAPHIC LOCATIONS. If the object entity is a date string, these are NOT appropriate.
+- "nationality" / "country of citizenship" / "country": These refer to citizenship or national affiliation. If the object is a location name used as a nationality descriptor (e.g., "German", "Austrian"), use the nationality/citizenship relation, NOT place_of_birth.
+- Only choose a relation if the object entity's type matches what the relation expects.
+
+Choices:
+{choices}

@@ -1,0 +1,18 @@
+You will be given a piece of text and a list of relational triples in the format of [Subject, Relation, Object] extracted from the text. For each relation present in the triples, your task is to write a natural-language description to express the meaning of the relation.
+
+Here are some examples:
+{few_shot_examples}
+
+Now write relation descriptions given the following text and triples. IMPORTANT requirements:
+- Use natural language — describe what TYPES of entities this relation typically connects, what DOMAINS it appears in, and what TEXTUAL PATTERNS indicate its presence.
+- Do NOT use template-style phrasing like "the subject entity... the object entity". Instead, write fluently as if you were documenting a knowledge graph schema.
+- Keep each description to 1-2 sentences.
+- Do NOT mention specific entity names from the text. The description should be reusable across different texts.
+- CRITICAL: You MUST define EVERY relation in the Relations list above. Do NOT skip any relation.
+  Output format: relation_name: definition (one per line, one line for each relation).
+  Even if a relation seems obvious, provide your best natural-language description.
+- Do NOT use Markdown formatting (no **bold**, no *italic*, no `code`). Output plain text only.
+
+Text: {text}
+Triples: {triples}
+Relations: {relations}

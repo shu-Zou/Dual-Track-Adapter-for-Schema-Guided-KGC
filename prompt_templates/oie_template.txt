@@ -1,0 +1,17 @@
+Your task is to transform the given text into a semantic graph in the form of a list of triples. The triples must be in the form of [Entity1, Relationship, Entity2]. In your answer, please strictly only include the triples and do not include any explanation or apologies.
+
+Here are some examples:
+{few_shot_examples}
+
+Now please extract triplets from the following text.
+
+CRITICAL RULES — violations will produce invalid results:
+- Output ONLY valid triplets. If a relation is missing or unclear, simply OMIT the triplet entirely. Do NOT output placeholders like "(no match)", "(skipping)", or "N/A".
+- Entities MUST be canonical named entities (proper nouns, specific names). Do NOT extract pronouns (he, she, it, they) or generic nominal mentions (the village, the company, the city) as entities.
+- Do NOT include any reasoning, commentary, markdown formatting (*bold*, `code`, [brackets]), or explanatory text in the fields.
+- Avoid redundant extraction among listed or coreferent entities. Extract only PRIMARY relationships connecting distinct real-world entities. Do NOT exhaustively enumerate all permutations among co-listed items.
+- Each triplet must have exactly 3 non-empty components. If a component is missing, skip the entire triplet.
+- STRICT EXTRACTION ONLY: Extract ONLY relations directly and explicitly stated in the text. Do NOT infer, guess, or extrapolate relationships merely implied or that "could be true in the real world". If the text says "X is in Y", extract (X, location, Y) — do NOT additionally infer (X, country, Z) or (Y, isPartOf, W) unless those are verbatim in the text. Common-sense or world-knowledge completions are FORBIDDEN.
+- ONE FACT, ONE REPRESENTATION: Do NOT generate multiple variants of the same fact with different wording (e.g., "June 1, 2009" AND "2009-06-01"). Each fact must appear exactly ONCE in its most natural canonical form.
+
+Text: {input_text}

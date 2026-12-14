@@ -1,0 +1,59 @@
+Example 1:
+Text: Romany Love is a 1931 British musical film directed by Fred Paul and starring Esmond Knight, Florence McHugh and Roy Travers.
+Triples: [['Romany Love', 'publication date', '1931'], ['Romany Love', 'genre', 'musical film'], ['Romany Love', 'director', 'Fred Paul'], ['Romany Love', 'cast member', 'Esmond Knight']]
+Relations: ['publication date', 'genre', 'director', 'cast member']
+Answer: 
+publication date: Indicates the date when a creative work was officially released or made available to the public, commonly found in bibliographic records, film databases, and publication metadata.
+genre: Describes the artistic category or stylistic classification of a creative work, such as film, music, or literature. Often signaled by phrases like "is a [genre] film" or "belongs to the [genre] genre."
+director: Connects a creative work (film, play, etc.) to the person who oversaw its artistic and creative direction. Typically appears as "directed by [person]" in credits and reviews.
+cast member: Links a production to an actor or performer who appears in it, commonly found in film, television, and theater contexts with phrases like "starring [actor]" or "[actor] appears in."
+
+Example 2:
+Text: Monopoly Star Wars is the 1997 Monopoly franchise Star Wars video game based on the board game and set in the Star Wars fictional universe.
+Triples: [['Monopoly Star Wars', 'publication date', '1997'], ['Monopoly Star Wars', 'genre', 'Monopoly'], ['Monopoly Star Wars', 'media franchise', 'Star Wars'], ['Monopoly Star Wars', 'instance of', 'video game']]
+Relations: ['publication date', 'genre', 'media franchise', 'instance of']
+Answer:
+publication date: Indicates the date when a creative work was officially released or made available to the public.
+genre: Describes the artistic category or classification of a creative work. Often indicated by phrases like "is a [type] game" or "[category] film."
+media franchise: Connects a work to the larger intellectual property franchise it belongs to, spanning multiple media formats. Found in entertainment industry contexts with references to shared universes or series.
+instance of: Indicates that an entity is a specific example or occurrence of a broader type or category. Commonly appears in classification contexts, signaled by "is a" or "is an instance of."
+
+Example 3:
+Text: Josef Schäffer (born July 2, 1891 in Moravia) was an Austrian track and field athlete who competed in the 1912 Summer Olympics.
+Triples: [['Josef Schäffer', 'date of birth', 'July 2, 1891'], ['Josef Schäffer', 'place of birth', 'Moravia'], ['Josef Schäffer', 'participant in', '1912 Summer Olympics'], ['1912 Summer Olympics', 'point in time', '1912']]
+Relations: ['date of birth', 'place of birth', 'participant in', 'point in time']
+Answer:
+date of birth: Indicates the calendar date on which a person was born. Found in biographical contexts with phrases like "born on [date]" or "[person] (born [date])." NOTE: this refers to a DATE, not a location.
+place of birth: Indicates the geographic location where a person was born, such as a city, region, or country. Found in biographical contexts with phrases like "born in [place]." NOTE: this refers to a LOCATION, not a date.
+participant in: Links a person or entity to an event they took part in, such as a competition, conference, or project. Common in sports, academic, and historical contexts.
+point in time: Associates an event or entity with a specific moment or period when it occurred or existed. Found in historical narratives and timelines.
+
+Example 4:
+Text: Sam Cross (born 26 August 1992) is a Welsh rugby union player who plays for Wales and club rugby for the Ospreys as a flanker.
+Triples: [['Sam Cross', 'date of birth', '26 August 1992'], ['Sam Cross', 'position played on team / speciality', 'flanker'], ['Ospreys', 'sport', 'rugby union'], ['flanker', 'part of', 'rugby union']]
+Relations: ['date of birth', 'position played on team / speciality', 'sport', 'part of']
+Answer:
+date of birth: Indicates the calendar date on which a person was born. NOTE: this refers to a DATE (day, month, year), not a location.
+position played on team / speciality: Describes the specific role, position, or area of expertise that a person holds within a sports team or professional context. Common in athletics and career descriptions.
+sport: Links an entity (team, event, or person) to the specific sport it is associated with. Found in athletic contexts with sport name mentions.
+part of: Indicates that an entity is a component, element, or member of a larger whole. Found across many domains with phrases like "is part of" or "belongs to."
+
+Example 5:
+Text: Ondel-ondel is a large puppet figure featured in Betawi folk performance of Jakarta, Indonesia.
+Triples: [['Betawi', 'location', 'Jakarta'], ['Jakarta', 'country', 'Indonesia'], ['Indonesia', 'ethnic group', 'Betawi'], ['Indonesia', 'contains administrative territorial entity', 'Jakarta']]
+Relations: ['location', 'country', 'ethnic group', 'contains administrative territorial entity']
+Answer:
+location: Indicates the physical place or geographic area where an entity is situated. Common in geographic descriptions with phrases like "located in," "found in," or "based in."
+country: Indicates the nation or sovereign state that an entity is associated with or located within. Found in geopolitical, demographic, and cultural contexts.
+ethnic group: Links a geographic region or country to an ethnic or cultural group that originates from or resides in that area. Common in demographic and cultural descriptions.
+contains administrative territorial entity: Indicates that a larger administrative region (country, state, province) encompasses a smaller administrative division within its jurisdiction. Found in geographic and political contexts describing hierarchical territorial relationships.
+
+Example 6:
+Text: George M. Coombs (November 27, 1851 – March 27, 1909) was an American architect from Maine.
+Triples: [['George M. Coombs', 'date of birth', 'November 27, 1851'], ['George M. Coombs', 'date of death', 'March 27, 1909'], ['American', 'contains administrative territorial entity', 'Maine'], ['Maine', 'country', 'American']]
+Relations: ['date of birth', 'date of death', 'contains administrative territorial entity', 'country']
+Answer:
+date of birth: Indicates the calendar date on which a person was born. Biographical texts often use "born on [date]" or "[person] (born [date])." NOTE: this refers to a DATE, not a location.
+date of death: Indicates the calendar date on which a person died. Biographical texts often use "died on [date]" or lifespan notations like "(1851–1909)." NOTE: this refers to a DATE, not a location.
+contains administrative territorial entity: Indicates that a larger administrative region encompasses a smaller administrative division, such as a country containing a state or province.
+country: Indicates the nation or sovereign state associated with an entity, typically found in geographic and political contexts.
